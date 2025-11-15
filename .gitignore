@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+.env.local
 
 # vercel
 .vercel
@@ -39,6 +40,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# foundry / anvil
 broadcast/
-.env.local
+artifacts/
+cache/
+*.anvil
+
+# rindexer (ADDED)
+marketplaceIndexer/**/tmp
+marketplaceIndexer/**/logs
+/tmp/rindexer*
+
+# docker volumes (ADDED)
+postgres_data/
+
+# your custom file (ADDED)
+terminal-commands.txt
+
+# example request payloads
 .example.request
