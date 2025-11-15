@@ -1,0 +1,164 @@
+388  pnpm next build
+  389  git init
+  390  git status
+  391  git add
+  392  git status
+  393  git add .
+  394  gist status
+  395  git status
+  396  git commit
+  397  git status
+  398  git commit -m 'ts-sender commit'
+  399  git remote add origin https://github.com/TTB8/ts-tsender-ui-cu
+  400  git push origin
+  401  git push --set-upstream origin master
+  402  clear
+  403  pd .
+  404  pd ..
+  405  cd .
+  406  cd ..
+  407  mkdir ts-nft-marketplace-cu
+  408  cd ts-nft-marketplace-cu/
+  409  clear
+  410  code .
+  411  history
+  412  git clone https://github.com/Cyfrin/ts-nft-marketplace-cu
+  413  git clone https://github.com/Cyfrin/ts-nft-marketplace-cu .
+  414  git branch
+  415  clear
+  416  pnpm install
+  417  cd ts-tsender-ui-cu
+  418  cd..
+  419  cd ..
+  420  cd ts-tsender-ui-cu
+  421  cat .env.local
+  422  pnpm version
+  423  pnpm install
+  424  pnpm run dev
+  425  pnpm anvil
+  426  pnpm run dev
+  427  curl -L https://rindexer.xyz/install.sh | bash
+  428  rindex //help
+  429  rindex --help
+  430  rindexer --help
+  431  docker --version
+  432  docker ps
+  433  docker --version
+  434  groups
+  435  docker ps
+  436  rindexer start indexer
+  437  docker ps
+  438  rindexer start indexer
+  439  docker ps
+  440  docker kill marketplaceindexer-postgresql-1
+  441  docker ps
+  442  docker volume ls
+  443  pnpm run dev
+  444  pnpm anvil
+  445  docker ps
+  446  docker volume ls
+  447  docker exec -it marketplaceindexer-postgresql-1 psql -U postgres
+  448  docker volume ls
+  449  docker volume rm marketplaceindexer_postgres_data
+  450  docker volume ls
+  451  docker ps -a
+  452  docker stop
+  453  docker stop marketplaceindexer-postgresql-1
+  454  docker volume ls
+  455  docker ps -a
+  456  docker rm marketplaceindexer-postgresql-1
+  457  docker volume ls
+  458  docker volume rm marketplaceindexer_postgres_data
+  459  clear
+  460  rindexer start indexer
+  461  pnpm anvil
+  462  pnpm run dev
+  463  cd marketplaceIndexer/
+  464  rindexer start indexer
+  465  cd marketplaceIndexer/
+  466  rindexer start indexer
+  467  clear
+  468  rindexer start
+  469  rindexer start all
+  470  rindexer start indexer
+  471  docker stop $(docker ps -aq)
+  472  docker rm $(docker ps -aq)
+  473  docker volume rm $(docker volume ls -q)
+  474  docker rm -v marketplaceindexer-postgresql-1
+  475  rindexer start all
+  476  pnpm run dev
+  477  pnpm anvil
+  478  pnpm run dev
+  479  docker rm -v marketplaceindexer-postgresql-1
+  480  docker ps
+  481  docker rm -v marketplaceindexer-postgresql-1
+  482  docker volume rm $(docker volume ls -q)
+  483  docker rm $(docker ps -aq)
+  484  docker stop $(docker ps -aq)
+  485  docker rm $(docker ps -aq)
+  486  docker volume rm $(docker volume ls -q)
+  487  docker rm -v marketplaceindexer-postgresql-1
+  488  docker ps
+  489  cd marketplaceIndexer/
+  490  docker ps
+  491  rindexer start all
+  492  pnpm run dev
+  493  pnpm anvil
+  494  docker
+  495  docker ps
+  496  docker-compose down
+  497  docker ps
+  498  docker volume rm marketplaceindexer_postgres_data 
+  499  docker rm -v marketplaceindexer-postgresql-1
+  500  rindexer start all
+  501  cd marketplaceIndexer/
+  502  rindexer start all
+  503  docker rm -v marketplaceindexer-postgresql-1
+  504  docker volume rm marketplaceindexer_postgres_data 
+  505  docker ps
+  506  docker-compose down
+  507  docker volume rm marketplaceindexer_postgres_data 
+  508  docker rm -v marketplaceindexer-postgresql-1
+  509  rindexer start all
+  510  pnpm run dev
+  511  pnpm anvil
+  512  clear
+  513  pnpm add uuid
+  514  pnpm add @types/uuid
+  515  rm -rf node_modules .pnpm-store && pnpm install
+  516  ls -la | head -20
+  517  du -sh node_modules && ls -lh pnpm-lock.yaml
+  518  test -d node_modules && echo "node_modules EXISTS" || echo "node_modules MISSING"
+  519  test -d node_modules/wagmi && echo "✓ wagmi FOUND" || echo "✗ wagmi MISSING"
+  520  ls node_modules | head -20
+  521  pnpm run dev
+  522  cd marketplaceIndexer/
+  523  rindexer start all
+  524  docker-compose down
+  525  docker volume rm marketplaceindexer_postgres_data 
+  526  docker ps
+  527  rindexer start all
+  528  docker-compose down
+  529  docker volume rm marketplaceindexer_postgres_data 
+  530  docker ps
+  531  cat node_modules/wagmi/package.json | grep -A 5 "\"main\"\|\"types\"\|\"exports\""
+  532  find .vscode -type f 2>/dev/null | head -10
+  533  code .
+  534  pnpm anvil
+  535  pnpm run dev
+  536  ls package.json
+  537  pnpm install
+  538  sudo chown -R $USER:$USER /mnt/c/Users/sigv/Desktop/Developer/foundry-f23/full-stack-web3-cu/ts-nft-marketplace-cu
+  539  ls
+  540  sudo chown -R $USER:$USER /mnt/c/Users/sigv/Desktop/Developer/foundry-f23/full-stack-web3-cu/ts-nft-marketplace-cu
+  541  pnpm install
+  542  pnpm list --depth=0
+  543  cat package.json
+  544  pnpm rebuild
+  545  docker ps
+  546  rindexer start all
+  547  cd marketplaceIndexer/
+  548  rindexer start all
+  549  pnpm run dev
+  550  pnpm anvil
+  551  history
